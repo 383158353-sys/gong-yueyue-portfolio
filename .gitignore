@@ -14,3 +14,8 @@ vite.config.d.ts
 
 .DS_Store
 Thumbs.db
+
+# 大视频、作品集 PDF、打印大图放 Releases 或网盘，不入库
+/*.mp4
+/*.pdf
+/毕设打印/
