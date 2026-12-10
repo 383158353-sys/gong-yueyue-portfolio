@@ -1,5 +1,10 @@
 # Gong Yueyue Portfolio
 
+> - **用途**：个人作品集网站（博士申请用）。
+> - **分层**：软件（全部仓库分工见 personal-hub 的项目总览）
+> - **关联**：归属 personal-hub 的「博士申请」；大视频、PDF、打印大图不放仓库，放 Releases 或网盘。
+> - **更新方式**：在分支上改，PR 合并到 main；协作规则见 [AGENTS.md](AGENTS.md)。
+
 Red and black personal portfolio website for Gong Yueyue / Emore, built with React, Vite, TypeScript, Tailwind CSS, Three.js, and local media assets.
 
 ## Local Development
